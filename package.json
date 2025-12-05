@@ -1,0 +1,21 @@
+{
+  "name": "formacao-qualidade",
+  "version": "1.0.0",
+  "description": "Uma aplicação Node.js extremamente simples, criada apenas para testar se **Node**, **Docker** e **Git** estão instalados corretamente.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/goncalo122016/epicjunior-tools-course.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/goncalo122016/epicjunior-tools-course/issues"
+  },
+  "homepage": "https://github.com/goncalo122016/epicjunior-tools-course#readme"
+}
